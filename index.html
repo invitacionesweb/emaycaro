@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LULI Y NICO</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.0/font/bootstrap-icons.css" integrity="sha384-7ynz3n3tAGNUYFZD3cWe5PDcE36xj85vyFkawcF6tIwxvIecqKvfwLiaFdizhPpN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelementplayer.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="audiodiv">
+        <audio id="myAudio" preload="auto">
+            <!-- Canción: Ordinary - Alex Warren (subir el mp3 con este nombre) -->
+            <source src="./ordinary-alexwarren.mp3" type="audio/mpeg">
+        </audio>
+        <div id="playPauseBtn" class="play">
+            <img src="./img/notamusical.png" alt="Icono de música">
+        </div>
+    </div>
+
+    <!-- Fecha del evento: 16/01/2027 19:30 hs (se configura en countdwon.js) -->
+    <p data-aos="fade-up" class="titulocontador">Faltan:</p>
+    <div class="contador">
+        <div class="bloque">
+            <div data-aos="fade-up" id="dias" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">Días</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="horas" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">horas</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="minutos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">minutos</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="segundos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">segundos</div>
+        </div>
+    </div>
+
+    <div class="datos-ubicacion">
+        <div>
+            <img data-aos="fade-down" src="./img-editable/icono1.png" alt="">
+        </div>
+        <div class="datos">
+            <div>
+                <p data-aos="fade-up">16 de enero de 2027<br>19:30 Hs - Salón O’clock<br>Ruta 6 Km 5,5, Río Tercero, Córdoba</p>
+                <a data-aos="fade-up" class="boton" target="_blank" href="https://maps.app.goo.gl/fZLA6Bhcn1VtEB9RA">CÓMO LLEGAR</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="novios">
+        <img src="./img-editable/fotos1.png" alt="">
+        <div class="icono2">
+            <img data-aos="fade-down" src="./img-editable/icono2.png" alt="">
+        </div>
+        <div class="icono3">
+            <img data-aos="fade-up" src="./img-editable/icono3.png" alt="">
+        </div>
+    </div>
+
+    <div class="timeline">
+        <p class="timeline-title">El gran día...</p>
+        <div class="iconos">
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/tulugar.png" alt="icono">
+                <p data-aos="fade-up">19:45 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Encontrá tu lugar</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/anillos.png" alt="icono">
+                <p data-aos="fade-up">20:30 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Ceremonia civil</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/copas.png" alt="icono">
+                <p data-aos="fade-up">21:15 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Recepción</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/cena.png" alt="icono">
+                <p data-aos="fade-up">22:00 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Cena</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/fiesta.png" alt="icono">
+                <p data-aos="fade-up">23:30 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Fiesta</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/vueltaacasa.png" alt="icono">
+                <p data-aos="fade-up">Cuando duelan los pies</p>
+                <P data-aos="fade-up" class="timing-text">Vuelta a casa</P>
+            </div>
+        </div>
+    </div>
+
+    <div id="section2" class="accordion">
+        <h3 data-aos="fade-up">Antes de que nos consultes...</h3>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CÓMO ME VISTO?</button>
+            <div class="accordion-content">
+                <p>QUEREMOS QUE TE SIENTAS CÓMODO/A PARA BAILAR, PERO QUE TAMBIÉN SE NOTE QUE ES UN DÍA ESPECIAL, ASÍ QUE: ELEGANTE SPORT Y SIN ESTRÉS! EL BLANCO LO RESERVAMOS PARA LA NOVIA. 🤍</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CUÁNTO SALE LA TARJETA?</button>
+            <div class="accordion-content">
+                <p> LA TARJETA TIENE UN VALOR DE $110.000 Y LA PODÉS ABONAR AL SIGUIENTE ALIAS:</p>
+<div class="gift-box">
+    <div class="boton2" data-copy="narniasalon.mp">COPIAR ALIAS</div>
+</div>
+<br>
+<p>VENÍ CON HAMBRE Y CON GANAS DE BAILAR 💃 ACÁ TE DEJAMOS EL MENÚ PARA QUE VAYAS ABRIENDO EL APETITO 🍽️</p>
+<br>
+<a class="boton2" href="menu.html">VER MENÚ</a>
+                <br><br>
+            </div>
+        </div>
+        
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ LES REGALO?</button>
+            <div class="accordion-content">
+                <p>LA PLANCHA, LA HELADERA Y LAS COPAS YA LAS TENEMOS 😉 SI QUERÉS SUMAR PARA NUESTRA LUNA DE MIEL, ESTOS SON NUESTROS DATOS:</p>
+                <div class="gift-block">
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="narniasalon.mp">COPIAR ALIAS PESOS</div>
+                    </div>
+                    <br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="narnialechuga.mp">COPIAR ALIAS DÓLARES</div>
+                    </div>
+                    <br>
+                    <!-- SIN DATO NUEVO: CBU (sigue el valor de ejemplo) -->
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="ESTOESUNEJEMPLO">COPIAR CBU</div>
+                    </div>
+                    <br>
+                    <!-- SIN DATO NUEVO: titular de la cuenta -->
+                    <p>Titular de la cuenta: Lourdes Pérez</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿PUEDO IR CON CHICOS?</button>
+            <div class="accordion-content">
+                <p>ESTA VEZ EL FESTEJO ES COSA DE GRANDES: LA CELEBRACIÓN SERÁ SOLO PARA ADULTOS (+18).</p>
+            </div>
+        </div>
+
+
+
+        <div class="icono4">
+            <img data-aos="fade-down" src="./img-editable/icono4.png" alt="">
+        </div>
+        <div class="icono5">
+            <img data-aos="fade-up" src="./img-editable/icono5.png" alt="">
+        </div>
+    </div>
+
+    <div class="forms">
+
+<form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbzBVr192LLeZ-B7zTmlAiqr8ZFThoHeb2EbwKY8AS54y64CX9sO9Pn9WNZWZotTlAZZFA/exec" class="formulario">
+
+  <label data-aos="fade-up" class="formtitle">Sólo faltas vos, ¿Venís?</label>
+
+  <div class="radio-group">
+    <label class="radio-option">
+      <input type="radio" name="ASISTENCIA" value="sí" required />
+      <span>Sí</span>
+    </label>
+    <label class="radio-option">
+      <input type="radio" name="ASISTENCIA" value="no" />
+      <span>No</span>
+    </label>
+  </div>
+
+  <input type="text" name="NOMBRE" placeholder="Nombre" required />
+  <input type="text" name="APELLIDO" placeholder="Apellido" required />
+
+  <select name="TARJETA" required>
+    <option value="" disabled selected>¿Abonaste la tarjeta?</option>
+    <option value="Sí">Sí</option>
+    <option value="Aún no">Aún no</option>
+  </select>
+
+  <select name="DIETA" id="dieta" required>
+    <option value="" disabled selected>Preferencias alimentarias</option>
+    <option value="Nada">Nada / Como de todo</option>
+    <option value="Vegano">Vegano</option>
+    <option value="Vegetariano">Vegetariano</option>
+    <option value="Celíaco">Celíaco</option>
+    <option value="Otro">Alergia / restricción / aclaración</option>
+  </select>
+
+  <input type="text" name="DIETA_OTRO" id="dieta-otro" placeholder="Contanos cuál" style="display:none;" />
+
+  <textarea name="CANCION" placeholder="Recomendale una canción al DJ 🎶"></textarea>
+
+  <textarea name="MENSAJE" placeholder="Dejale un mensaje a los novios 🤍"></textarea>
+
+  <button type="submit" class="boton">ENVIAR</button>
+</form>
+
+ 
+        <p data-aos="fade-up">RECORDÁ COMPLETAR EL <br> FORMULARIO ANTES DEL 11 DE ENERO.</p>
+    </div>
+
+    <div class="novios">
+        <img src="./img-editable/fotos2.png" alt="">
+        <div class="icono6">
+            <img data-aos="fade-up" src="./img-editable/icono6.png" alt="">
+        </div>
+    </div>
+
+    <div class="end">
+        <img data-aos="fade-up" src="./img-editable/manosanillos.png" alt="">
+        <h2 data-aos="fade-up">Ema &amp; Caro</h2>
+        <p data-aos="fade-down">Te esperamos</p>
+    </div>
+
+    <footer>
+        <div class="contenido">
+            <div>
+                <img src="./img/logosiquiero.png" alt="icono si quiero">
+                <p>Hecho con &hearts; <br>
+                &#169; <b>Si,quiero!</b> - invitaciones inteligentes.
+                <br> Todos los derechos reservados.</p>
+            </div>
+            <div class="contenido-list">
+                <ul>
+                    <li><a target="_blank" href="https://www.instagram.com/siquiero.arg/"><i class="bi bi-instagram"></i></a></li>
+                    <li><a target="_blank" href="https://www.facebook.com/Invitaciones-web-112187784608681"><i class="bi bi-facebook"></i></a></li>
+                    <li><a target="_blank" href="mailto:siquiero.invitaciones@gmail.com"><i class="bi bi-envelope"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Verificar: el nombre de archivo abajo tiene "countdwon" — si el archivo real
+         se llama "countdown.js" el contador no va a cargar. -->
+    <script src="./countdwon.js"></script>
+    <script src="./reproductor.js"></script>
+    <script src="./form.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelement-and-player.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init();
+
+            // Reproduce el audio apenas la persona hace el primer scroll
+            var audio = document.getElementById('myAudio');
+            function playOnScroll() {
+                audio.play().catch(function (e) {
+                    console.warn('El navegador bloqueó la reproducción automática', e);
+                });
+                document.removeEventListener('scroll', playOnScroll);
+            }
+            document.addEventListener('scroll', playOnScroll);
+
+            // Acordeón de preguntas frecuentes (uno abierto a la vez)
+            var headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(function (header) {
+                header.addEventListener('click', function () {
+                    var item = header.parentElement;
+                    var yaEstabaActivo = item.classList.contains('active');
+                    headers.forEach(function (otroHeader) {
+                        otroHeader.parentElement.classList.remove('active');
+                    });
+                    if (!yaEstabaActivo) item.classList.add('active');
+                });
+            });
+
+            // Copiar CBU / alias al portapapeles
+            document.querySelectorAll('[data-copy]').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    copiarAlPortapapeles(el.getAttribute('data-copy'));
+                });
+            });
+        });
+
+        function copiarAlPortapapeles(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(texto)
+                    .then(function () { alert('Copiaste "' + texto + '" a tu portapapeles'); })
+                    .catch(function () { copiarAlPortapapeleFallback(texto); });
+            } else {
+                copiarAlPortapapeleFallback(texto);
+            }
+        }
+
+        function copiarAlPortapapeleFallback(texto) {
+            var tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = texto;
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            alert('Copiaste "' + texto + '" a tu portapapeles');
+        }
+    </script>
+
+</body>
+</html>
